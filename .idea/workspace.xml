@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f815b555-bbfe-48c8-8104-a6eaac2b4745" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CompilerWorkspaceConfiguration">
+    <option name="MAKE_PROJECT_ON_SAVE" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Bqx0ZGWrpEoAlE8vhpWKQCxDdj" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "F:/work_space/IDEA_work/Code_Java",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "F:/work_space/IDEA_work/Code_Java/day_9/src/Main.java",
+    "project.structure.last.edited": "模块",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.rainbow.brackets.root",
+    "vue.rearranger.settings.migration": "true",
+    "应用程序.Arrays_Two_Dimesional.executor": "Run",
+    "应用程序.Cal_1.executor": "Run",
+    "应用程序.Game.executor": "Run",
+    "应用程序.Guess.executor": "Run",
+    "应用程序.HelloWorld.executor": "Run",
+    "应用程序.Main.executor": "Run",
+    "应用程序.Switch_demo1.executor": "Debug",
+    "应用程序.Switch_month.executor": "Run",
+    "应用程序.TestPerson.executor": "Run",
+    "应用程序.WhileTest1.executor": "Run",
+    "应用程序.arr0.executor": "Run",
+    "应用程序.bank.executor": "Run",
+    "应用程序.compare.executor": "Run",
+    "应用程序.copy.executor": "Run",
+    "应用程序.demo1.executor": "Run",
+    "应用程序.demo2.executor": "Run",
+    "应用程序.ff1.executor": "Debug",
+    "应用程序.for1.executor": "Run",
+    "应用程序.for2.executor": "Run",
+    "应用程序.if_else_if.executor": "Run",
+    "应用程序.if_test.executor": "Debug",
+    "应用程序.sz1.executor": "Run",
+    "应用程序.yingbi.executor": "Run"
+  }
+}]]></component>
+  <component name="RunManager" selected="应用程序.TestPerson">
+    <configuration name="Arrays_Two_Dimesional" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="shuzu.Arrays_Two_Dimesional" />
+      <module name="day_6" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="shuzu.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestPerson" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="staticc.TestPerson" />
+      <module name="day_9" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="staticc.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="demo1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="fangfa.demo1" />
+      <module name="day_7" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="fangfa.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="demo2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="fangfa.demo2" />
+      <module name="day_7" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="fangfa.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ff1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="fangfa.ff1" />
+      <module name="day_7" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="fangfa.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="应用程序.TestPerson" />
+        <item itemvalue="应用程序.demo2" />
+        <item itemvalue="应用程序.demo1" />
+        <item itemvalue="应用程序.ff1" />
+        <item itemvalue="应用程序.Arrays_Two_Dimesional" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="f815b555-bbfe-48c8-8104-a6eaac2b4745" name="更改" comment="" />
+      <created>1775230179125</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1775230179125</updated>
+      <workItem from="1775230182551" duration="3852000" />
+      <workItem from="1776234766009" duration="132000" />
+      <workItem from="1776235005303" duration="28000" />
+      <workItem from="1777033818351" duration="32743000" />
+      <workItem from="1777202337184" duration="92000" />
+      <workItem from="1777300478283" duration="8686000" />
+      <workItem from="1777475337918" duration="15000" />
+      <workItem from="1777478017229" duration="61000" />
+      <workItem from="1777533844531" duration="6776000" />
+      <workItem from="1777548511039" duration="289000" />
+      <workItem from="1777548818654" duration="99000" />
+      <workItem from="1777548935786" duration="586000" />
+      <workItem from="1777550176833" duration="433000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/day_2/src/Main.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

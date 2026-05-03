@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Code_Java.iml" filepath="$PROJECT_DIR$/Code_Java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day_10/day_10.iml" filepath="$PROJECT_DIR$/day_10/day_10.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day_2/day_2.iml" filepath="$PROJECT_DIR$/day_2/day_2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day_4/day_4.iml" filepath="$PROJECT_DIR$/day_4/day_4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day_5/day_5.iml" filepath="$PROJECT_DIR$/day_5/day_5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day_6/day_6.iml" filepath="$PROJECT_DIR$/day_6/day_6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day_7/day_7.iml" filepath="$PROJECT_DIR$/day_7/day_7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day_9/day_9.iml" filepath="$PROJECT_DIR$/day_9/day_9.iml" />
+    </modules>
+  </component>
+</project>
